@@ -378,8 +378,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-<div align="center">
-    <b>Built with ❤️ for the Agentic AI LS'26 Capstone Project</b>
-    <br/>
-    <sub>⭐ Star this repo if you found it helpful!</sub>
-</div>
+
